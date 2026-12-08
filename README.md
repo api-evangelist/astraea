@@ -72,26 +72,39 @@ Astraea is a Y Combinator-backed (Spring 2026) clinical trial automation platfor
 
 Everything profiled for Astraea is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/astraea/](https://apis.io/providers/astraea/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Astraea Clinical Data Management API](https://apis.io/apis/astraea/astraea-clinical-data-management-api/) — API documented at Astraea guides covering data management and platform features.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Astraea Domain Security](https://apis.io/security/astraea/astraea-domain-security/)
+- [Astraea Trust Center](https://apis.io/security/astraea/astraea-trust-center/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.tryastraea.com/)
+- [Documentation](https://www.tryastraea.com/guides)
+- [Getting started](https://www.tryastraea.com/book-a-demo)
+- [API reference](https://www.tryastraea.com/platform/data-management)
 - [Support](https://www.tryastraea.com/contact)
+- [Blog](https://www.tryastraea.com/blog)
+- [Security](https://www.tryastraea.com/security)
+- [Compliance](https://www.tryastraea.com/security)
+- [Terms of service](https://www.tryastraea.com/terms)
+- [Privacy policy](https://www.tryastraea.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 5.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -102,7 +115,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 4.8 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -118,15 +131,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.3** — Health
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/astraea/](https://apis.io/providers/astraea/).
 
